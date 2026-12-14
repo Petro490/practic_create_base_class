@@ -1,0 +1,38 @@
+# Кэш интерпретатора Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+
+# Сборка и упаковка
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Секреты и локальная конфигурация
+.env
+.env.*
+!.env.example
+
+# Файлы IDE и ОС
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Тесты и покрытие
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Логи и временные файлы
+*.log
+*.tmp
